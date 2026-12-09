@@ -1,20 +1,20 @@
 {
-  "name": "lmstudio",
-  "package": "lmstudio",
-  "version": "1.0.0",
-  "title": "مكتبة lmstudio — مكتبة lmstudio للغة APL للغة APL",
-  "description": "مكتبة lmstudio للغة APL. كلمات عربية للغة APL تلف حزمة lmstudio.",
-  "entry": "lmstudio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lmstudio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lmstudio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lmstudio"
+ "name": "lmstudio",
+ "package": "lmstudio",
+ "version": "1.0.0",
+ "title": "مكتبة lmstudio للغة APL",
+ "description": "مكتبة lmstudio للغة APL. كلمات عربية للغة APL تلف حزمة lmstudio.",
+ "entry": "lmstudio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lmstudio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lmstudio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lmstudio"
 }
