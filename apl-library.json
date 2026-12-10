@@ -3,7 +3,7 @@
  "package": "lmstudio",
  "version": "1.0.0",
  "title": "مكتبة lmstudio للغة APL",
- "description": "مكتبة lmstudio للغة APL. كلمات عربية للغة APL تلف حزمة lmstudio.",
+ "description": "التعامل مع نماذج LM Studio بأسماء عربية: أخطاء التنبؤ والإعدادات الجاهزة.",
  "entry": "lmstudio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
